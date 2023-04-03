@@ -14,7 +14,13 @@
   ~ See the License for the specific language governing permissions and
   ~ limitations under the License.
   -->
-<com.android.car.ui.uxr.DrawableStateLinearLayout
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
+<org.codelinaro.bike.ui.uxr.DrawableStateLinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/qc_tile_wrapper"
     android:layout_width="wrap_content"
@@ -22,7 +28,7 @@
     android:gravity="center"
     android:orientation="vertical"
     android:background="?android:attr/selectableItemBackground">
-    <com.android.car.ui.uxr.DrawableStateToggleButton
+    <org.codelinaro.bike.ui.uxr.DrawableStateToggleButton
         android:id="@+id/qc_tile_toggle_button"
         android:background="@android:color/transparent"
         android:layout_width="@dimen/qc_toggle_size"
@@ -33,9 +39,9 @@
         android:layout_marginEnd="@dimen/qc_toggle_margin"
         android:clickable="false"
         android:focusable="false"/>
-    <com.android.car.ui.uxr.DrawableStateTextView
+    <org.codelinaro.bike.ui.uxr.DrawableStateTextView
         android:id="@android:id/summary"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:textAppearance="@style/TextAppearance.QC.Subtitle"/>
-</com.android.car.ui.uxr.DrawableStateLinearLayout>
+</org.codelinaro.bike.ui.uxr.DrawableStateLinearLayout>

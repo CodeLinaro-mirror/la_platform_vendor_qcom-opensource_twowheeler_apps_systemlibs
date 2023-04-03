@@ -13,13 +13,19 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.qc.view;
+package org.codelinaro.bike.qc.view;
 
-import static com.android.car.qc.QCItem.QC_ACTION_SLIDER_VALUE;
-import static com.android.car.qc.QCItem.QC_ACTION_TOGGLE_STATE;
-import static com.android.car.qc.QCItem.QC_TYPE_ACTION_SWITCH;
-import static com.android.car.qc.view.QCView.QCActionListener;
+import static org.codelinaro.bike.qc.QCItem.QC_ACTION_SLIDER_VALUE;
+import static org.codelinaro.bike.qc.QCItem.QC_ACTION_TOGGLE_STATE;
+import static org.codelinaro.bike.qc.QCItem.QC_TYPE_ACTION_SWITCH;
+import static org.codelinaro.bike.qc.view.QCView.QCActionListener;
 
 import android.app.PendingIntent;
 import android.content.Context;
@@ -48,14 +54,14 @@ import androidx.annotation.LayoutRes;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import com.android.car.qc.QCActionItem;
-import com.android.car.qc.QCItem;
-import com.android.car.qc.QCRow;
-import com.android.car.qc.QCSlider;
-import com.android.car.qc.R;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.qc.QCActionItem;
+import org.codelinaro.bike.qc.QCItem;
+import org.codelinaro.bike.qc.QCRow;
+import org.codelinaro.bike.qc.QCSlider;
+import org.codelinaro.bike.qc.R;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 import com.android.car.ui.utils.DirectManipulationHelper;
-import com.android.car.ui.uxr.DrawableStateToggleButton;
+import org.codelinaro.bike.ui.uxr.DrawableStateToggleButton;
 
 /**
  * Quick Controls view for {@link QCRow} instances.

@@ -13,8 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.qc.view;
+package org.codelinaro.bike.qc.view;
 
 import android.annotation.ColorInt;
 import android.content.Context;
@@ -26,7 +32,7 @@ import android.graphics.drawable.LayerDrawable;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import com.android.car.qc.R;
+import org.codelinaro.bike.qc.R;
 
 /**
  * Utility class used by {@link QCTileView} and {@link QCRowView}

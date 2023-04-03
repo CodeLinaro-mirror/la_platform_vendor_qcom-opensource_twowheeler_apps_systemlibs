@@ -13,15 +13,21 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.qc.controller;
+package org.codelinaro.bike.qc.controller;
 
-import static com.android.car.qc.provider.BaseQCProvider.EXTRA_ITEM;
-import static com.android.car.qc.provider.BaseQCProvider.EXTRA_URI;
-import static com.android.car.qc.provider.BaseQCProvider.METHOD_BIND;
-import static com.android.car.qc.provider.BaseQCProvider.METHOD_DESTROY;
-import static com.android.car.qc.provider.BaseQCProvider.METHOD_SUBSCRIBE;
-import static com.android.car.qc.provider.BaseQCProvider.METHOD_UNSUBSCRIBE;
+import static org.codelinaro.bike.qc.provider.BaseQCProvider.EXTRA_ITEM;
+import static org.codelinaro.bike.qc.provider.BaseQCProvider.EXTRA_URI;
+import static org.codelinaro.bike.qc.provider.BaseQCProvider.METHOD_BIND;
+import static org.codelinaro.bike.qc.provider.BaseQCProvider.METHOD_DESTROY;
+import static org.codelinaro.bike.qc.provider.BaseQCProvider.METHOD_SUBSCRIBE;
+import static org.codelinaro.bike.qc.provider.BaseQCProvider.METHOD_UNSUBSCRIBE;
 
 import android.content.ContentProviderClient;
 import android.content.Context;
@@ -42,7 +48,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
 import androidx.annotation.WorkerThread;
 
-import com.android.car.qc.QCItem;
+import org.codelinaro.bike.qc.QCItem;
 
 import java.util.concurrent.Executor;
 
